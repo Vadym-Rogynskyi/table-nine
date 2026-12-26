@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Table Nine</title>
+<meta name="description" content="A wedding seating planner that knows who must sit together, who must not, and rearranges the room to keep the peace.">
+<meta property="og:title" content="Table Nine">
+<meta property="og:description" content="A wedding seating planner that knows who must sit together, who must not, and rearranges the room to keep the peace.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/table-nine/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/table-nine/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5B3A63">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Table Nine</h1><div class="sc"><div><output id="sc">0</output> harmony</div><button class="go" id="go">Keep the peace for me</button></div></header>
+<main class="hall"><div id="room" aria-label="Seating plan"><div class="dance">Dance floor</div></div><aside><section><h2>Who's who</h2><div class="key"><span style="background:var(--mint)">Her side</span><span style="background:#f3c6b5">His side</span><span style="background:#cfd4f3">Friends</span></div><p style="margin-top:10px">Drag a guest onto another guest to swap them. Or tap one, then the other.</p></section><section><h2>House rules</h2><ul id="rules"></ul><div class="add"><select id="a" aria-label="First guest"></select><select id="b" aria-label="Second guest"></select><select id="k" class="w" aria-label="Rule"><option value="t">must sit together</option><option value="x">must be kept apart</option><option value="n">wants to be near the couple</option></select><button class="w" id="ad">Add rule</button></div></section><section><h2>Guest names</h2><div class="add"><input id="nm" placeholder="Tap a guest, then rename" aria-label="Guest name"><button id="rn">Rename</button><button class="w" id="cp">Copy table list</button></div></section></aside></main>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
